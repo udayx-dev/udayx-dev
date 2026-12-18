@@ -85,6 +85,9 @@ AI-powered attendance system using face recognition.
 - Student Coordinator — Developer's Club
 - Industry Mentorship under Sashikant Kulkarni
 
+## Open Source Contributions
+![OSS Contributions](oss-badge.svg)
+
 ## GitHub Stats
 
 <p align="center">
