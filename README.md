@@ -1,121 +1,33 @@
-# Uday Shinde
+<img width="100%" src="./assets/sahyadri.svg" alt="Uday Shinde · Pune, India" />
 
-<!-- Text heading is intentional: the header image below is decoration, not the only name on the page. -->
+I’m **Uday**, a Computer Engineering student in Pune graduating in **2028**. I build web apps and contribute to open source. I’m looking for a **software engineering internship** where I can work on backend systems and developer tools.
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Uday%20Shinde&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Uday Shinde" />
-</p>
+[Portfolio](https://udayx.dev) · [LinkedIn](https://www.linkedin.com/in/udayxshinde/) · [Try InternTrack](https://intern-track-phi.vercel.app/) · [My pull requests](https://github.com/pulls?q=is%3Apr+author%3Audayx-dev+is%3Apublic)
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF4FA3&center=true&vCenter=true&width=435&lines=Full+Stack+Developer;AI+Enthusiast;Backend+Engineer;Building+InternTrack" alt="Typing animation" />
-</p>
+## What I’m building
 
-<p align="center">
-  <a href="https://udayx.dev"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://github.com/udayx-dev"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://linkedin.com/in/udayxshinde"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <img src="https://komarev.com/ghpvc/?username=udayx-dev&style=for-the-badge&color=C026D3" alt="Profile views" />
-</p>
+### [InternTrack](https://github.com/udayx-dev/InternTrack) · An internship application tracker
 
-## About Me
+I built InternTrack to answer two questions during placement season. Which applications need my attention today? Which ones are still waiting on a reply?
 
-```javascript
-const uday = {
-  degree: "B.Tech CSE, GH RISTU Pune (2028)",
-  focus: ["Full Stack Development", "Backend Engineering", "AI"],
-  currentlyBuilding: "InternTrack",
-  learning: "System Design",
-  goal: "Software Engineering internship with full-time conversion",
-  philosophy: "Build software that is simple, maintainable, scalable and useful."
-};
-```
+The board keeps deadlines, recruiter contacts and interview stages together. Drag a card from **Applied** to **Interview** and it moves immediately. If the server can’t save the change, the card moves back and you see an error.
 
-- 🚀 Building **InternTrack**
-- 🤖 Developing AI-powered applications
-- 📚 Learning System Design
-- ⚙️ Improving Backend Engineering
-- 💼 Preparing for Software Engineering internships
+[See how the rollback works](https://github.com/udayx-dev/InternTrack/blob/main/interntrack-client/src/hooks/useApplications.js#L37-L52) · React, Node.js, Express, MongoDB
 
-## Tech Stack
+## Open source
 
-| Category | Tools |
-| --- | --- |
-| Languages | Python, C++, Java, JavaScript |
-| Frontend | React, Tailwind |
-| Backend | Node.js, Express, Flask |
-| Databases | MongoDB, MySQL, PostgreSQL |
-| Tools | Docker, Git, GitHub, VS Code, Postman |
+- **[go-magnetar #238](https://github.com/wmentor/go-magnetar/pull/238) · Merged** — Fixed a bug where a single `|` in a Jira table cell could split it into two. The fix preserves text that’s already escaped and leaves code blocks alone.
+- **[OpenTelemetry Kotlin #2040](https://github.com/open-telemetry/opentelemetry-kotlin/pull/2040) · Proposed** — Added a warning when a configured export batch is larger than its queue, with regression tests for YAML and environment variables.
+- **[DJ Toolkit #107](https://github.com/tomgreef/dj-toolkit/pull/107) · Merged** — Linked the dependency register from the docs index and contributor instructions.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,javascript,react,nodejs,express,flask,mongodb,mysql,postgresql,docker,git,github,vscode&perline=8" alt="Tech stack icons" />
-</p>
+## Other projects
 
-## Featured Projects
+**[NexaBank](https://github.com/udayx-dev/NexaBank)** · Java, Spring Boot  
+An ATM simulator with three demo accounts. Transfer funds between accounts and inspect the last ten transactions.
 
-### InternTrack
-
-Modern job application tracking platform.
-
-**Tech:** React, Express, MongoDB, Tailwind
-**Highlights:** Authentication, CRUD, Dashboard, Responsive UI
-
-- [Live Demo](https://intern-track-phi.vercel.app)
-- [Repository](https://github.com/udayx-dev/InternTrack)
-
-### Smart Attendance
-
-AI-powered attendance system using face recognition.
-
-**Tech:** Python, Flask, OpenCV, SQLite
-**Highlights:** Face Recognition, Analytics, Attendance Reports
-
-- [Repository](https://github.com/udayx-dev/smart-attendance-system)
-
-### More Projects
-
-- [uday-portfolio-fullstack](https://github.com/udayx-dev/uday-portfolio-fullstack) — Full-stack personal portfolio with AI chatbot, PostgreSQL, contact system and admin dashboard
-- [NexaBank](https://github.com/udayx-dev/NexaBank)
-- [Nova_Assistant](https://github.com/udayx-dev/Nova_Assistant) — Voice-controlled Python assistant
-- [crypto-address-collection-system](https://github.com/udayx-dev/crypto-address-collection-system)
-
-## Achievements
-
-- Cummins Nurturing Brilliance Scholarship (2026)
-- Top 25 Team — UDAAN Innovation Challenge
-- Student Coordinator — Developer's Club
-- Industry Mentorship under Sashikant Kulkarni
-
-## Open Source Contributions
-![OSS Contributions](oss-badge.svg)
-
-## GitHub Stats
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=udayx-dev&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF4FA3&icon_color=C026D3&text_color=C9D1D9" alt="GitHub stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=udayx-dev&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF4FA3&text_color=C9D1D9" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=udayx-dev&hide_border=true&background=0D1117&ring=FF4FA3&fire=C026D3&currStreakLabel=FF4FA3&sideNums=C9D1D9&currStreakNum=FFFFFF&sideLabels=8FA3C7&dates=6B7A99&stroke=0D1117" alt="GitHub streak" />
-</p>
-
-## Contribution Snake
-
-<!-- Generated by .github/workflows/snake.yml (Platane/snk).
-     The snake SVG appears after that workflow runs once and pushes to the output branch. -->
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/udayx-dev/udayx-dev/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/udayx-dev/udayx-dev/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/udayx-dev/udayx-dev/output/github-contribution-grid-snake.svg" />
-</picture>
-
-## Random Dev Quote
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random developer quote" />
-</p>
+**[Smart Attendance](https://github.com/udayx-dev/smart-attendance-system)** · Python, Flask, OpenCV, SQLite  
+A classroom attendance app that matches webcam images to registered students and turns attendance records into reports.
 
 ---
 
-*Building software that solves real-world problems.*
+I received the **Cummins Nurturing Brilliance Scholarship** in 2026. My team also placed in the **top 25** at the UDAAN Innovation Challenge.
