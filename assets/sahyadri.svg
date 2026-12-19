@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="216" viewBox="0 0 1080 216">
+<title>Uday Shinde — Pune, India</title>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#252254"/><stop offset=".48" stop-color="#ae6296"/><stop offset=".8" stop-color="#ff9875"/><stop offset="1" stop-color="#ffda89"/></linearGradient>
+<linearGradient id="night"><stop stop-color="#10132e"/><stop offset=".34" stop-color="#171638" stop-opacity=".96"/><stop offset=".76" stop-color="#211844" stop-opacity="0"/></linearGradient>
+<clipPath id="frame"><rect width="1080" height="216" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1080" height="216" fill="url(#sky)"/>
+<circle cx="824" cy="134" r="92" fill="#ffc28d" opacity=".12"/>
+<circle cx="824" cy="134" r="72" fill="#ffcb95" opacity=".19"/>
+<circle cx="824" cy="134" r="55" fill="#ffe4a1"/>
+<path fill="#ffba97" opacity=".65" d="M675 112h116v3H675zm43-6h43v2h-43zm130 23h106v3H848zm30-7h45v2h-45z"/>
+<path fill="#a5577c" d="M400 164l110-53 50 15 30-9 17 6 54 2 17 18 64 16 52-14 40 5 53-17 52-4 32-18 109-11v116H400z"/>
+<path fill="#59396d" d="M300 115l135-20 99 42 61 9 21 12 34 1 79 23 118-22 50-23 46-9 38-35 99-18v141H300z"/>
+<path fill="#302450" d="M550 216l82-31 54-3 54-20 38 2 37 16 55-5 61-23 38-2 51-21 60 3v84z"/>
+<path fill="#181832" d="M0 216V90l514 29 29 16 37 4 29 26 44 8 78 32 63-6 30-10 50-5 43-22 18-26 19-7 16-25 17-3V90h9v-5h12v5h17V78h6v-5h12v5h6v5h12v-5h9v138z"/>
+<path stroke="#171832" stroke-width="3" d="M1037 75V40"/><path fill="#ff925c" d="M1038 40l30 7-30 7z"/>
+<rect width="1080" height="216" fill="url(#night)"/>
+<path stroke="#fff4d1" stroke-width="2" d="M630 40v10m-5-5h10m295-16v8m-4-4h8M531 66v6m-3-3h6"/>
+<path stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".74" d="M493 34h0m78 9h0m35 40h0m84-57h0m31 41h0m52-25h0m90-13h0m30 43h0m76-22h0m-322 46h0"/>
+<text x="50" y="115" fill="#fff8f2" font-family="Arial,Helvetica,sans-serif" font-size="72" font-weight="700" letter-spacing="-3">Uday Shinde</text>
+<text x="54" y="161" fill="#ffc6a3" font-family="monospace" font-size="22" letter-spacing="3">PUNE, INDIA  /  @UDAYX-DEV</text>
+</g></svg>
