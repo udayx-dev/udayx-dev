@@ -2,8 +2,8 @@
 	
 	<svg
   width="720"
-  height="356"
-  viewBox="0 0 720 356"
+  height="412"
+  viewBox="0 0 720 412"
   xmlns="http://www.w3.org/2000/svg"
   role="img"
   aria-label="Open Source Contributions">
@@ -79,7 +79,7 @@
     x="0"
     y="0"
     width="720"
-    height="356"
+    height="412"
     rx="20"/>
 
   <!-- Header -->
@@ -93,17 +93,17 @@
 
   <!-- Stats -->
   <g transform="translate(48, 132)">
-    <text class="stat">1</text>
+    <text class="stat">2</text>
     <text class="stat-label" y="22">Projects</text>
   </g>
 
   <g transform="translate(220, 132)">
-    <text class="stat">1</text>
+    <text class="stat">2</text>
     <text class="stat-label" y="22">PRs merged</text>
   </g>
 
   <g transform="translate(390, 132)">
-    <text class="stat">1</text>
+    <text class="stat">24</text>
     <text class="stat-label" y="22">Lines changed</text>
   </g>
 
@@ -123,8 +123,19 @@
   
   <g transform="translate(48, 260)">
     <text class="repo-name">
+      @citrusframework/citrus
+      <tspan class="repo-stars"> ★ 489</tspan>
+    </text>
+
+    <text class="repo-meta" y="22">
+      1 PRs merged
+    </text>
+  </g>
+  
+  <g transform="translate(48, 316)">
+    <text class="repo-name">
       @firstcontributions/first-contributions
-      <tspan class="repo-stars"> ★ 57.2K</tspan>
+      <tspan class="repo-stars"> ★ 57.3K</tspan>
     </text>
 
     <text class="repo-meta" y="22">
